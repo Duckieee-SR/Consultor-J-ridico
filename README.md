@@ -17,7 +17,7 @@ O utilizador descreve o seu problema e a aplicação atua como um conselheiro: e
 
 Antes de começares, precisas de ter:
 * **Python 3.12** instalado no teu computador.
-* Pelo menos uma **API Key** de um modelo de linguagem (o sistema suporta e faz *fallback* automático entre: **DeepSeek**, **Google Gemini** ou **Groq**).
+* Pelo menos uma **API Key** de um modelo de linguagem (o sistema actual suporta: **DeepSeek**).
 
 ---
 
