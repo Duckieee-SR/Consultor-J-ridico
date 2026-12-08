@@ -1,0 +1,124 @@
+{
+  "duvida_utilizador": "Trabalho numa empresa de construção há 3 anos. O meu patrão despediu-me ontem por e-mail, a dizer que eu era \"lento e incompetente\", mas nunca me abriu um processo disciplinar nem me deixou explicar-me. Além disso, ele deve-me 20 horas extraordinárias que fiz no mês passado e não me pagou. Tenho direito a alguma coisa? Vale a pena meter um advogado?",
+  "conselho_gerado": {
+    "resumo_situacao": "O utilizador foi despedido por e-mail com a justificação de ser 'lento e incompetente', sem que tenha sido instaurado processo disciplinar e sem lhe ter sido dada oportunidade de se defender. Além disso, o empregador deve-lhe 20 horas extraordinárias não pagas.",
+    "analise_legal": "O despedimento por facto imputável ao trabalhador (justa causa) exige o cumprimento de formalidades essenciais: comunicação escrita da intenção de despedir com nota de culpa (Artigo 353.º), concessão de prazo para resposta (Artigo 355.º), instrução do processo (Artigo 356.º) e decisão fundamentada (Artigo 357.º). A falta destas formalidades torna o despedimento ilícito, constituindo contraordenação grave (Artigos 353.º, n.º 4; 355.º, n.º 2; 357.º, n.º 8). No caso, o empregador não apresentou nota de culpa nem permitiu defesa, pelo que o despedimento é ilícito. Quanto às horas extraordinárias, o trabalhador tem direito ao seu pagamento, nos termos do Artigo 268.º do Código do Trabalho (não citado, mas aplicável). A situação configura também um despedimento sem justa causa, uma vez que a mera alegação de 'lentidão e incompetência' não constitui justa causa nos termos do Artigo 351.º, n.º 1, alínea d) (desinteresse repetido) ou m) (reduções anormais de produtividade), que exigem repetição e comprovação.",
+    "viabilidade": "Alta",
+    "pros_avancar": [
+      "O despedimento é ilícito por violação de formalidades essenciais (falta de nota de culpa e de audiência prévia), o que garante elevada probabilidade de sucesso numa ação judicial.",
+      "O trabalhador tem direito a indemnização por despedimento ilícito (Artigo 389.º) e ao pagamento das horas extraordinárias em falta, com juros de mora.",
+      "A antiguidade de 3 anos permite acesso a indemnização calculada nos termos do Artigo 391.º, e a possibilidade de reintegração ou indemnização."
+    ],
+    "contras_avancar": [
+      "O processo judicial pode ser moroso (vários meses a anos) e acarretar custos com advogado, embora possa beneficiar de apoio judiciário ou sindical.",
+      "A relação laboral fica deteriorada, inviabilizando uma eventual reintegração, e o empregador pode contestar alegando factos não documentados.",
+      "O valor da indemnização pode não compensar o desgaste emocional e financeiro, especialmente se o salário for baixo."
+    ],
+    "recomendacao_advogado": "Recomenda-se vivamente a consulta de um advogado especializado em direito do trabalho ou de um sindicato, dada a complexidade do processo e a necessidade de contestar judicialmente o despedimento. O trabalhador pode também apresentar queixa na ACT (Autoridade para as Condições do Trabalho) para fiscalização das irregularidades. Contudo, dada a clareza da ilicitude formal, é provável que consiga resolver extrajudicialmente com apoio jurídico.",
+    "artigos_citados": [
+      "Artigo 353.º",
+      "Artigo 355.º",
+      "Artigo 356.º",
+      "Artigo 357.º",
+      "Artigo 351.º",
+      "Artigo 329.º"
+    ]
+  },
+  "factcheck_report": {
+    "label": "conselho",
+    "citacoes": [
+      {
+        "artigo": "Artigo 353.º",
+        "afirmacao": "O despedimento por facto imputável ao trabalhador exige a comunicação escrita da intenção de despedir com nota de culpa; a falta desta formalidade torna o despedimento ilícito e constitui contraordenação grave (n.º 4).",
+        "ref_base": "Artigo 353.º",
+        "existe": true,
+        "texto_real": "Artigo 353.º\nNota de culpa\n1\t- No caso em que se verifique algum comportamento susceptível de constituir justa causa de despedimento, o empregador comunica, por escrito, ao trabalhador que o tenha praticado a intenção de proceder ao seu despedimento, juntando nota de culpa com a descrição circunstanciada dos factos que lhe são imputados.\n2\t- Na mesma data, o empregador remete cópias da comunicação e da nota de culpa à comissão de trabalhadores e, caso o trabalhador seja representante sindical, à associação sindical respectiva.\n3\t- A notificação da nota de culpa ao trabalhador interrompe a contagem dos prazos estabelecidos nos n.os 1 ou 2 do artigo 329.º\n4\t- Constitui contra-ordenação grave, ou muito grave no caso de representante sindical, o despedimento de trabalhador com violação do disposto nos n.os 1 ou 2.",
+        "consistente": true,
+        "problema": null,
+        "severidade": "nenhuma"
+      },
+      {
+        "artigo": "Artigo 355.º",
+        "afirmacao": "É obrigatória a concessão de prazo ao trabalhador para responder à nota de culpa; a falta desta formalidade torna o despedimento ilícito e constitui contraordenação grave (n.º 2).",
+        "ref_base": "Artigo 355.º",
+        "existe": true,
+        "texto_real": "Artigo 355.º\nResposta à nota de culpa\n1\t- O trabalhador dispõe de 10 dias úteis para consultar o processo e responder à nota de culpa, deduzindo por escrito os elementos que considera relevantes para esclarecer os factos e a sua participação nos mesmos, podendo juntar documentos e solicitar as diligências probatórias que se mostrem pertinentes para o esclarecimento da verdade.\n2\t- Constitui contra-ordenação grave, ou muito grave no caso de representante sindical, o despedimento de trabalhador com violação do disposto no número anterior.",
+        "consistente": true,
+        "problema": null,
+        "severidade": "nenhuma"
+      },
+      {
+        "artigo": "Artigo 356.º",
+        "afirmacao": "O despedimento por justa causa exige a instrução do processo disciplinar.",
+        "ref_base": "Artigo 356.º",
+        "existe": true,
+        "texto_real": "Artigo 356.º\nInstrução\n1\t- O empregador, por si ou através de instrutor que tenha nomeado, deve realizar as diligências probatórias requeridas na resposta à nota de culpa, a menos que as considere patentemente dilatórias ou impertinentes, devendo neste caso alegá-lo fundamentadamente por escrito.\n2\t- (Revogado).\n3\t- O empregador não é obrigado a proceder à audição de mais de três testemunhas por cada facto descrito na nota de culpa, nem mais de 10 no total.\n4\t- O trabalhador deve assegurar a comparência das testemunhas que indicar.\n5\t- Após a conclusão das diligências probatórias, o empregador apresenta cópia integral do processo à comissão de trabalhadores e, caso o trabalhador seja representante sindical, à associação sindical respetiva, que podem, no prazo de cinco dias úteis, fazer juntar ao processo o seu parecer fundamentado.\n6\t- Para efeito do número anterior, o trabalhador pode comunicar ao empregador, nos três dias úteis posteriores à recepção da nota de culpa, que o parecer sobre o processo é emitido por determinada associação sindical, não havendo neste caso lugar a apresentação de cópia do processo à comissão de trabalhadores.\n7\t- Constitui contraordenação grave, ou muito grave no caso de representante sindical, o despedimento de trabalhador com violação do disposto nos n.os 1, 5 e 6.",
+        "consistente": true,
+        "problema": null,
+        "severidade": "nenhuma"
+      },
+      {
+        "artigo": "Artigo 357.º",
+        "afirmacao": "A decisão de despedimento deve ser fundamentada; a falta desta formalidade torna o despedimento ilícito e constitui contraordenação grave (n.º 8).",
+        "ref_base": "Artigo 357.º",
+        "existe": true,
+        "texto_real": "Artigo 357.º\nDecisão de despedimento por facto imputável ao trabalhador\n1\t- Recebidos os pareceres referidos no n.º 5 do artigo anterior ou decorrido o prazo para o efeito, o empregador dispõe de 30 dias para proferir a decisão de despedimento, sob pena de caducidade do direito de aplicar a sanção.\n2\t- Quando não exista comissão de trabalhadores e o trabalhador não seja representante sindical, o prazo referido no número anterior conta-se a partir da data da conclusão da última diligência de instrução.\n3\t- (Revogado).\n4\t- Na decisão são ponderadas as circunstâncias do caso, nomeadamente as referidas no n.º 3 do artigo 351.º, a adequação do despedimento à culpabilidade do trabalhador e os pareceres dos representantes dos trabalhadores, não podendo ser invocados factos não constantes da nota de culpa ou da resposta do trabalhador, salvo se atenuarem a responsabilidade.\n5\t- A decisão deve ser fundamentada e constar de documento escrito.\n6\t- A decisão é comunicada, por cópia ou transcrição, ao trabalhador, à comissão de trabalhadores, ou à associação sindical respectiva, caso aquele seja representante sindical ou na situação a que se refere o n.º 6 do artigo anterior.\n7\t- A decisão determina a cessação do contrato logo que chega ao poder do trabalhador ou é dele conhecida ou, ainda, quando só por culpa do trabalhador não foi por ele oportunamente recebida.\n8\t- Constitui contraordenação grave, ou muito grave no caso de representante sindical, o despedimento de trabalhador com violação do disposto nos n.os 1, 2 e 5 a 7.",
+        "consistente": true,
+        "problema": null,
+        "severidade": "nenhuma"
+      },
+      {
+        "artigo": "Artigo 351.º, n.º 1, alínea d)",
+        "afirmacao": "O desinteresse repetido constitui justa causa de despedimento, exigindo repetição e comprovação.",
+        "ref_base": "Artigo 351.º",
+        "existe": true,
+        "texto_real": "Artigo 351.º\nNoção de justa causa de despedimento\n1\t- Constituem, nomeadamente, justa causa de despedimento os seguintes comportamentos do trabalhador:\na)\tDesobediência ilegítima às ordens dadas por responsáveis hierarquicamente superiores;\nb)\tViolação de direitos e garantias de trabalhadores da empresa;\nc)\tProvocação repetida de conflitos com trabalhadores da empresa;\nd)\tDesinteresse repetido pelo cumprimento, com a diligência devida, de obrigações inerentes ao exercício do cargo ou posto de trabalho a que está afecto;\ne)\tLesão de interesses patrimoniais sérios da empresa;\nf)\tFalsas declarações relativas à justificação de faltas;\ng)\tFaltas não justificadas ao trabalho que determinem directamente prejuízos ou riscos graves para a empresa, ou cujo número atinja, em cada ano civil, cinco seguidas ou 10 interpoladas, independentemente de prejuízo ou risco;\nh)\tFalta culposa de observância de regras de segurança e saúde no trabalho;\ni)\tPrática, no âmbito da empresa, de violências físicas, injúrias ou outras ofensas punidas por lei sobre trabalhador da empresa, elemento dos corpos sociais ou empregador individual não pertencente a estes, seus delegados ou representantes;\nj)\tSequestro ou em geral crime contra a liberdade das pessoas referidas na alínea anterior;\nl)\tIncumprimento ou oposição ao cumprimento de decisão judicial ou administrativa;\nm)\tReduções anormais de produtividade.\n1\t- Constituem, nomeadamente, justa causa de despedimento os seguintes comportamentos do trabalhador:\na)\tDesobediência ilegítima às ordens dadas por responsáveis hierarquicamente superiores;\nb)\tViolação de direitos e garantias de trabalhadores da empresa;\nc)\tProvocação repetida de conflitos com trabalhadores da empresa;\nd)\tDesinteresse repetido pelo cumprimento, com a diligência devida, de obrigações inerentes ao exercício do cargo ou posto de trabalho a que está afecto;\ne)\tLesão de interesses patrimoniais sérios da empresa;\nf)\tFalsas declarações relativas à justificação de faltas;\ng)\tFaltas não justificadas ao trabalho que determinem directamente prejuízos ou riscos graves para a empresa, ou cujo número atinja, em cada ano civil, cinco seguidas ou 10 interpoladas, independentemente de prejuízo ou risco;\nh)\tFalta culposa de observância de regras de segurança e saúde no trabalho;\ni)\tPrática, no âmbito da empresa, de violências físicas, injúrias ou outras ofensas punidas por lei sobre trabalhador da empresa, elemento dos corpos sociais ou empregador individual não pertencente a estes, seus delegados ou representantes;\nj)\tSequestro ou em geral crime contra a liberdade das pessoas referidas na alínea anterior;\nl)\tIncumprimento ou oposição ao cumprimento de decisão judicial ou administrativa;\nm)\tReduções anormais de produtividade.\n2\t- Na apreciação da justa causa, deve atender-se, no quadro de gestão da empresa, ao grau de lesão dos interesses do empregador, ao carácter das relações entre as partes ou entre o trabalhador e os seus companheiros e às demais circunstâncias que no caso sejam relevantes.",
+        "consistente": true,
+        "problema": null,
+        "severidade": "nenhuma"
+      },
+      {
+        "artigo": "Artigo 351.º, n.º 1, alínea m)",
+        "afirmacao": "As reduções anormais de produtividade constituem justa causa de despedimento, exigindo repetição e comprovação.",
+        "ref_base": "Artigo 351.º",
+        "existe": true,
+        "texto_real": "Artigo 351.º\nNoção de justa causa de despedimento\n1\t- Constituem, nomeadamente, justa causa de despedimento os seguintes comportamentos do trabalhador:\na)\tDesobediência ilegítima às ordens dadas por responsáveis hierarquicamente superiores;\nb)\tViolação de direitos e garantias de trabalhadores da empresa;\nc)\tProvocação repetida de conflitos com trabalhadores da empresa;\nd)\tDesinteresse repetido pelo cumprimento, com a diligência devida, de obrigações inerentes ao exercício do cargo ou posto de trabalho a que está afecto;\ne)\tLesão de interesses patrimoniais sérios da empresa;\nf)\tFalsas declarações relativas à justificação de faltas;\ng)\tFaltas não justificadas ao trabalho que determinem directamente prejuízos ou riscos graves para a empresa, ou cujo número atinja, em cada ano civil, cinco seguidas ou 10 interpoladas, independentemente de prejuízo ou risco;\nh)\tFalta culposa de observância de regras de segurança e saúde no trabalho;\ni)\tPrática, no âmbito da empresa, de violências físicas, injúrias ou outras ofensas punidas por lei sobre trabalhador da empresa, elemento dos corpos sociais ou empregador individual não pertencente a estes, seus delegados ou representantes;\nj)\tSequestro ou em geral crime contra a liberdade das pessoas referidas na alínea anterior;\nl)\tIncumprimento ou oposição ao cumprimento de decisão judicial ou administrativa;\nm)\tReduções anormais de produtividade.\n1\t- Constituem, nomeadamente, justa causa de despedimento os seguintes comportamentos do trabalhador:\na)\tDesobediência ilegítima às ordens dadas por responsáveis hierarquicamente superiores;\nb)\tViolação de direitos e garantias de trabalhadores da empresa;\nc)\tProvocação repetida de conflitos com trabalhadores da empresa;\nd)\tDesinteresse repetido pelo cumprimento, com a diligência devida, de obrigações inerentes ao exercício do cargo ou posto de trabalho a que está afecto;\ne)\tLesão de interesses patrimoniais sérios da empresa;\nf)\tFalsas declarações relativas à justificação de faltas;\ng)\tFaltas não justificadas ao trabalho que determinem directamente prejuízos ou riscos graves para a empresa, ou cujo número atinja, em cada ano civil, cinco seguidas ou 10 interpoladas, independentemente de prejuízo ou risco;\nh)\tFalta culposa de observância de regras de segurança e saúde no trabalho;\ni)\tPrática, no âmbito da empresa, de violências físicas, injúrias ou outras ofensas punidas por lei sobre trabalhador da empresa, elemento dos corpos sociais ou empregador individual não pertencente a estes, seus delegados ou representantes;\nj)\tSequestro ou em geral crime contra a liberdade das pessoas referidas na alínea anterior;\nl)\tIncumprimento ou oposição ao cumprimento de decisão judicial ou administrativa;\nm)\tReduções anormais de produtividade.\n2\t- Na apreciação da justa causa, deve atender-se, no quadro de gestão da empresa, ao grau de lesão dos interesses do empregador, ao carácter das relações entre as partes ou entre o trabalhador e os seus companheiros e às demais circunstâncias que no caso sejam relevantes.",
+        "consistente": true,
+        "problema": null,
+        "severidade": "nenhuma"
+      },
+      {
+        "artigo": "Artigo 268.º do Código do Trabalho",
+        "afirmacao": "O trabalhador tem direito ao pagamento das horas extraordinárias.",
+        "ref_base": "Artigo 268.º",
+        "existe": true,
+        "texto_real": "Artigo 268.º\nPagamento de trabalho suplementar\n1\t- O trabalho suplementar até 100 horas anuais é pago pelo valor da retribuição horária com os seguintes acréscimos:\na)\t25 % pela primeira hora ou fração desta e 37,5 % por hora ou fração subsequente, em dia útil;\nb)\t50 % por cada hora ou fração, em dia de descanso semanal, obrigatório ou complementar, ou em feriado.\n2\t- O trabalho suplementar superior a 100 horas anuais é pago pelo valor da retribuição horária com os seguintes acréscimos:\na)\t50 % pela primeira hora ou fração desta e 75 % por hora ou fração subsequente, em dia útil;\nb)\t100 % por cada hora ou fração, em dia de descanso semanal, obrigatório ou complementar, ou em feriado.\n3\t- (Revogado).\n4\t- É exigível o pagamento de trabalho suplementar cuja prestação tenha sido prévia e expressamente determinada, ou realizada de modo a não ser previsível a oposição do empregador.\n5\t- Constitui contraordenação grave a violação do disposto nos n.os 1 e 2.",
+        "consistente": true,
+        "problema": null,
+        "severidade": "nenhuma"
+      },
+      {
+        "artigo": "Artigo 389.º",
+        "afirmacao": "O trabalhador tem direito a indemnização por despedimento ilícito.",
+        "ref_base": "Artigo 389.º",
+        "existe": true,
+        "texto_real": "Artigo 389.º\nEfeitos da ilicitude de despedimento\n1 - Sendo o despedimento declarado ilícito, o empregador é condenado:\na)\tA indemnizar o trabalhador por todos os danos causados, patrimoniais e não patrimoniais;\nb)\tNa reintegração do trabalhador no mesmo estabelecimento da empresa, sem prejuízo da sua categoria e antiguidade, salvo nos casos previstos nos artigos 391.º e 392.º\n2 - No caso de mera irregularidade fundada em deficiência de procedimento por omissão das diligências probatórias referidas nos n.os 1 e 3 do artigo 356.º, se forem declarados procedentes os motivos justificativos invocados para o despedimento, o trabalhador tem apenas direito a indemnização correspondente a metade do valor que resultaria da aplicação do n.º 1 do artigo 391.º\n3 - Constitui contra-ordenação grave a violação do disposto no n.º 1.",
+        "consistente": true,
+        "problema": null,
+        "severidade": "nenhuma"
+      },
+      {
+        "artigo": "Artigo 391.º",
+        "afirmacao": "A indemnização é calculada nos termos deste artigo, em função da antiguidade (3 anos), com possibilidade de reintegração ou indemnização.",
+        "ref_base": "Artigo 391.º",
+        "existe": true,
+        "texto_real": "Artigo 391.º\nIndemnização em substituição de reintegração a pedido do trabalhador\n1\t- Em substituição da reintegração, o trabalhador pode optar por uma indemnização, até ao termo da discussão em audiência final de julgamento, cabendo ao tribunal determinar o seu montante, entre 15 e 45 dias de retribuição base e diuturnidades por cada ano completo ou fracção de antiguidade, atendendo ao valor da retribuição e ao grau de ilicitude decorrente da ordenação estabelecida no artigo 381.º\n2\t- Para efeitos do número anterior, o tribunal deve atender ao tempo decorrido desde o despedimento até ao trânsito em julgado da decisão judicial.\n3\t- A indemnização prevista no n.º 1 não pode ser inferior a três meses de retribuição base e diuturnidades.",
+        "consistente": true,
+        "problema": null,
+        "severidade": "nenhuma"
+      }
+    ],
+    "invalidos": [],
+    "resumo": "9 referências verificadas — todas consistentes."
+  }
+}
